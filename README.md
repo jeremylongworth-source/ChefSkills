@@ -174,3 +174,13 @@ See the [open-source roadmap](docs/open-source-roadmap.md) for acceptance criter
 ## License
 
 ChefSkills is released under the [MIT License](LICENSE).
+
+## Project policies
+
+- [CHANGELOG](CHANGELOG.md)
+
+## Support development
+
+If ChefSkills is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).
