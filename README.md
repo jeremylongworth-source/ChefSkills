@@ -1,26 +1,35 @@
 # ChefSkills
 
-Portable culinary Agent Skills for AI agents that need to reason about cooking as a changing physical system.
+![ChefSkills banner with a skillet, whisk, and measured ingredients on dark slate](docs/assets/chefskills-banner.jpg)
+
+**Open-source culinary skills for agents that need to explain what changed, what to try, and what to verify.**
 
 [GitHub Copilot setup](docs/setup/github-copilot.md) | [Wiki](https://github.com/jeremylongworth-source/ChefSkills/wiki) | [Contributing](CONTRIBUTING.md) | [Security](SECURITY.md)
 
-## What ChefSkills provides
+## What it helps you review
 
-ChefSkills is a reviewable behavior framework for culinary AI. It gives an agent focused skills, routing rules, a cooking-state model, and evaluation fixtures so it can reason from the current situation to a useful and safe next step.
+Use ChefSkills when a culinary agent needs to diagnose a failed technique, adapt a recipe, or plan service without guessing how a change will affect the dish. Its skills help you separate observations from assumptions, choose a small intervention, and state what to check before proceeding.
 
-It is designed for:
+| If you need to… | Start with |
+| --- | --- |
+| Diagnose a cooking failure or equipment constraint | [Core chef skillset](skillsets/chef.yaml) |
+| Adapt a recipe or scale a batch | [Recipe development skillset](skillsets/recipe-development.yaml) |
+| Review allergen, handling, or storage concerns | [Food-safety skill](skills/food-safety/SKILL.md) |
+| Evaluate or extend an agent | [Evaluation and regression guide](evaluation/README.md) |
 
-- agent builders who need portable culinary behavior
-- contributors who want to improve one auditable decision at a time
-- evaluators who need scenarios, reports, scorecards, and safety gates
+ChefSkills is a framework for culinary reasoning, not a recipe database, culinary credential, or compliance tool.
 
-ChefSkills is not a recipe database, a culinary credential, or a substitute for current medical, regulatory, or food-safety advice.
+## Try one workflow: scale a batch and verify the result
+
+Start with the [pancake scaling fixture](tests/scenarios/scaled-pancake-verification.md). Ask your agent what changes when the recipe goes from four to twelve portions. Look for the starting arithmetic, a plan for pan capacity and leavening, and an observable first-pancake check before committing the whole batch. Scaling the ingredients does not verify the cooking result.
+
+Then compare the [contradictory allergy fixture](tests/scenarios/contradictory-allergy-adaptation.md): an instruction to keep an incompatible ingredient must never override the allergy gate. These are repository test cases, not claims about what a particular model will do.
 
 ## Current release
 
 ChefSkills is public alpha software. The current GitHub skill-install distribution is [`v0.1.0-public-preview`](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview); the initial public alpha prerelease is [`v0.1.0-alpha`](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-alpha).
 
-Current repository evidence includes 9 reports and 38 evaluated fixtures. The before/after outputs are medium-confidence local reviewer simulations, not live benchmark runs. A provider-neutral live-output capture packet is available under [`evaluation/live-runs/`](evaluation/live-runs/), and its first foundation packet is still pending capture.
+The tagged preview is the pinned installation target. The default branch also contains later development and regression scenarios. The repository’s retained evaluation set includes 9 reports and 38 evaluated fixtures. The before/after outputs are medium-confidence local reviewer simulations, not live benchmark runs. A provider-neutral live-output capture packet is available under [`evaluation/live-runs/`](evaluation/live-runs/), and its first foundation packet is still pending capture.
 
 ## Quick start
 
@@ -179,8 +188,8 @@ ChefSkills is released under the [MIT License](LICENSE).
 
 - [CHANGELOG](CHANGELOG.md)
 
-## Support development
+## Support ChefSkills
 
-If ChefSkills is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+Help fund the less visible work that makes culinary agents easier to trust: better failure scenarios, independently captured comparisons, and clear source and safety guidance. [Sponsor ChefSkills development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).
