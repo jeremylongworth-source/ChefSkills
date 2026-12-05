@@ -1,0 +1,35 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PMGate ChefSkills",
+  "description": "Culinary agent skills for recipe scaling, technique troubleshooting, and conservative food-safety review.",
+  "branch": "main",
+  "folders": [
+    "docs/setup",
+    "docs/releases"
+  ],
+  "excludeFolders": [
+    "skills",
+    "skillsets",
+    "agents",
+    "evaluation",
+    "router",
+    "state",
+    "tests",
+    "scripts"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "changelog.md",
+    "LICENSE.md",
+    "license.md",
+    "CODE_OF_CONDUCT.md",
+    "_Footer.md",
+    "_Sidebar.md",
+    "v0.1.0-alpha-evidence-decision.md"
+  ],
+  "rules": [
+    "Pin v0.1.0-public-preview for the documented Copilot installation and distinguish the tagged preview from default-branch development.",
+    "Treat food safety and allergens as hard gates. Use current authoritative sources and appropriate qualified review; do not claim compliance, endorsement, or live model performance.",
+    "Treat skillsets as composition manifests. Use host-specific setup to install individual skills; retrieving documentation does not install anything."
+  ]
+}
